@@ -1,0 +1,14 @@
+
+# Validating content
+__pycache__/
+*.pyc
+*.pt
+*.pth
+out/
+data/
+*.zip
+triton/
+.DS_Store
+.vscode/
+lightning_logs/
+wandb/
